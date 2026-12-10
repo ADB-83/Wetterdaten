@@ -1,21 +1,21 @@
 {
   "aktuell": {
-    "zeitstempel": "2026-12-10T08:52:37.485Z",
+    "zeitstempel": "2026-12-10T08:57:42.578Z",
     "temp_dach": 1.1,
-    "temp_schatten": 3.9,
+    "temp_schatten": 4,
     "hum_dach": 92,
     "wind": 5,
     "regen_heute": 0.2,
     "regen_gestern": 0,
-    "regen_aktiv": false,
+    "regen_aktiv": true,
     "temp_dach_min": 0,
     "temp_dach_max": 1.1,
     "temp_schatten_min": 1.5,
-    "temp_schatten_max": 3.9,
+    "temp_schatten_max": 4,
     "hum_dach_min": 92,
     "hum_dach_max": 93,
     "wind_min": 0,
-    "wind_max": 5.8
+    "wind_max": 7.4
   },
   "verlauf": [
     {
