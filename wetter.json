@@ -1,23 +1,41 @@
 {
   "aktuell": {
-    "zeitstempel": "2026-12-31T01:00:00.003Z",
-    "temp_dach": 6.6,
-    "temp_schatten": 7.2,
-    "hum_dach": 59,
-    "wind": 8,
+    "zeitstempel": "2026-12-31T01:20:00.003Z",
+    "temp_dach": 6.1,
+    "temp_schatten": 7,
+    "hum_dach": 62,
+    "wind": 5,
     "regen_heute": 0,
     "regen_gestern": 0,
     "regen_aktiv": false,
-    "temp_dach_min": 6.6,
+    "temp_dach_min": 6.1,
     "temp_dach_max": 9,
-    "temp_schatten_min": 7.2,
+    "temp_schatten_min": 7,
     "temp_schatten_max": 8.7,
     "hum_dach_min": 52,
-    "hum_dach_max": 59,
+    "hum_dach_max": 62,
     "wind_min": 0,
     "wind_max": 16.2
   },
   "verlauf": [
+    {
+      "zeitstempel": "2026-12-31T01:20:00.003Z",
+      "temp_dach": 6.1,
+      "temp_schatten": 7,
+      "hum_dach": 62,
+      "wind": 5,
+      "regen_heute": 0,
+      "regen_gestern": 0,
+      "regen_aktiv": false,
+      "temp_dach_min": 6.1,
+      "temp_dach_max": 9,
+      "temp_schatten_min": 7,
+      "temp_schatten_max": 8.7,
+      "hum_dach_min": 52,
+      "hum_dach_max": 62,
+      "wind_min": 0,
+      "wind_max": 16.2
+    },
     {
       "zeitstempel": "2026-12-31T01:00:00.003Z",
       "temp_dach": 6.6,
@@ -1709,24 +1727,6 @@
       "hum_dach_max": 87,
       "wind_min": 0,
       "wind_max": 10.2
-    },
-    {
-      "zeitstempel": "2026-12-29T18:20:00.003Z",
-      "temp_dach": 1.6,
-      "temp_schatten": 1.1,
-      "hum_dach": 78,
-      "wind": 4,
-      "regen_heute": 0,
-      "regen_gestern": 0,
-      "regen_aktiv": false,
-      "temp_dach_min": 1.4,
-      "temp_dach_max": 9.6,
-      "temp_schatten_min": 1.1,
-      "temp_schatten_max": 7,
-      "hum_dach_min": 57,
-      "hum_dach_max": 87,
-      "wind_min": 0,
-      "wind_max": 9.6
     }
   ]
 }
