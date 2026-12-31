@@ -1,13 +1,13 @@
 {
   "aktuell": {
-    "zeitstempel": "2026-12-31T06:20:00.004Z",
+    "zeitstempel": "2026-12-31T06:25:55.757Z",
     "temp_dach": 4.2,
-    "temp_schatten": 4.8,
+    "temp_schatten": 4.9,
     "hum_dach": 83,
-    "wind": 4,
-    "regen_heute": 0.6,
+    "wind": 6,
+    "regen_heute": 0.9,
     "regen_gestern": 0,
-    "regen_aktiv": true,
+    "regen_aktiv": false,
     "temp_dach_min": 4.2,
     "temp_dach_max": 9,
     "temp_schatten_min": 4.4,
